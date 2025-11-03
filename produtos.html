@@ -1,0 +1,146 @@
+ <!DOCTYPE html>
+ <html lang="pt-br">
+ <head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>Produtos — Sol PVC</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/css/styles.css" />
+ </head>
+ <body>
+   <header class="header">
+     <div class="container nav">
+       <a class="brand" href="index.html"><span class="brand__logo">SP</span><span class="brand__name">Sol PVC</span></a>
+       <nav>
+         <button class="nav__toggle" aria-label="Abrir menu">
+           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16" stroke="#003366" stroke-width="2" stroke-linecap="round"/></svg>
+         </button>
+         <div class="nav__links">
+           <a class="nav__link" href="index.html">Home</a>
+           <a class="nav__link" href="produtos.html">Produtos</a>
+           <a class="nav__link" href="sobre.html">Sobre</a>
+           <a class="nav__link" href="downloads.html">Catálogo</a>
+           <a class="nav__link" href="onde-encontrar.html">Onde Encontrar</a>
+           <a class="nav__link" href="blog.html">Blog</a>
+           <a class="nav__link nav__cta" href="contato.html">Fale Conosco</a>
+         </div>
+       </nav>
+     </div>
+   </header>
+
+   <section class="section">
+     <div class="container">
+       <h1 style="margin-top:0;color:#0F172A;">Produtos</h1>
+       <p class="muted">Escolha por categoria ou use a busca para encontrar seu produto.</p>
+       <div class="spacer-sm"></div>
+       <div class="filter-bar">
+         <button class="filter-chip active" data-filter="all">Todos</button>
+         <button class="filter-chip" data-filter="agua">Água fria</button>
+         <button class="filter-chip" data-filter="esgoto">Esgoto</button>
+         <button class="filter-chip" data-filter="conexoes">Conexões</button>
+         <button class="filter-chip" data-filter="acessorios">Acessórios</button>
+         <div class="search-bar" style="margin-left:auto;">
+           <input class="search-input" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos" />
+         </div>
+       </div>
+
+       <div class="grid grid-3">
+         <article class="card reveal" data-category="agua" id="agua-fria">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1565538420870-da08ff96a207?q=80&w=1200&auto=format&fit=crop" alt="Tubo PVC Água Fria"></div>
+           <div class="card__body">
+             <h3 class="card__title">Tubo PVC Água Fria PN 15</h3>
+             <p class="card__text">Ideal para instalações prediais com alta estanqueidade.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+         <article class="card reveal" data-category="agua">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop" alt="Tubo PVC Marrom"></div>
+           <div class="card__body">
+             <h3 class="card__title">Tubo PVC Água Fria PN 10</h3>
+             <p class="card__text">Versátil e leve, com excelente custo-benefício.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+         <article class="card reveal" data-category="esgoto" id="esgoto">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=1200&auto=format&fit=crop" alt="Tubo Esgoto"></div>
+           <div class="card__body">
+             <h3 class="card__title">Tubo Esgoto Série Normal</h3>
+             <p class="card__text">Resistência para redes de esgoto sanitário.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+         <article class="card reveal" data-category="esgoto">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1572981512431-4b3b4c5c2d37?q=80&w=1200&auto=format&fit=crop" alt="Tubo Esgoto Reforçado"></div>
+           <div class="card__body">
+             <h3 class="card__title">Tubo Esgoto Série Reforçada</h3>
+             <p class="card__text">Alto desempenho para aplicações exigentes.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+         <article class="card reveal" data-category="conexoes" id="conexoes">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1565538810643-3ae2038cc58b?q=80&w=1200&auto=format&fit=crop" alt="Conexão Joelho"></div>
+           <div class="card__body">
+             <h3 class="card__title">Joelho 90º PVC</h3>
+             <p class="card__text">Conexão precisa para mudanças de direção.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+         <article class="card reveal" data-category="conexoes">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1581093588512-2a2b2f6a4d40?q=80&w=1200&auto=format&fit=crop" alt="Tê PVC"></div>
+           <div class="card__body">
+             <h3 class="card__title">Tê PVC</h3>
+             <p class="card__text">Derivações com estanqueidade e resistência.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+         <article class="card reveal" data-category="acessorios">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1610568789764-1c0f5a1e0e74?q=80&w=1200&auto=format&fit=crop" alt="Acessório"></div>
+           <div class="card__body">
+             <h3 class="card__title">Fita Veda Rosca</h3>
+             <p class="card__text">Vedação confiável para roscas de conexões.</p>
+             <a class="btn secondary" href="produto.html">Ver detalhes</a>
+           </div>
+         </article>
+       </div>
+     </div>
+   </section>
+
+   <footer class="footer">
+     <div class="container footer__grid">
+       <div>
+         <div class="brand" style="text-decoration:none;">
+           <span class="brand__logo">SP</span>
+           <span class="brand__name" style="color:#fff;">Sol PVC</span>
+         </div>
+         <p class="muted" style="margin-top:10px;color:#B9C6D4;">Tubos e conexões para obras que constroem o futuro.</p>
+       </div>
+       <div>
+         <h4 style="margin:0 0 10px;color:#fff;">Páginas</h4>
+         <a href="index.html">Home</a><br>
+         <a href="produtos.html">Produtos</a><br>
+         <a href="sobre.html">Sobre</a>
+       </div>
+       <div>
+         <h4 style="margin:0 0 10px;color:#fff;">Suporte</h4>
+         <a href="downloads.html">Catálogo</a><br>
+         <a href="contato.html">Contato</a>
+       </div>
+       <div>
+         <h4 style="margin:0 0 10px;color:#fff;">Redes</h4>
+         <a href="#">Instagram</a><br>
+         <a href="#">LinkedIn</a>
+       </div>
+     </div>
+     <div class="container footer__bottom">
+       <span>© <span id="year"></span> Sol PVC. Todos os direitos reservados.</span>
+       <span>Privacidade • Termos</span>
+     </div>
+   </footer>
+
+   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+   <script src="assets/js/main.js"></script>
+ </body>
+ </html>
+

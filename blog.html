@@ -1,0 +1,99 @@
+ <!DOCTYPE html>
+ <html lang="pt-br">
+ <head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>Blog — Sol PVC</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/css/styles.css" />
+ </head>
+ <body>
+   <header class="header">
+     <div class="container nav">
+       <a class="brand" href="index.html"><span class="brand__logo">SP</span><span class="brand__name">Sol PVC</span></a>
+       <nav>
+         <button class="nav__toggle" aria-label="Abrir menu">
+           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16" stroke="#003366" stroke-width="2" stroke-linecap="round"/></svg>
+         </button>
+         <div class="nav__links">
+           <a class="nav__link" href="index.html">Home</a>
+           <a class="nav__link" href="produtos.html">Produtos</a>
+           <a class="nav__link" href="blog.html">Blog</a>
+           <a class="nav__link" href="contato.html">Fale Conosco</a>
+         </div>
+       </nav>
+     </div>
+   </header>
+
+   <section class="section">
+     <div class="container">
+       <h1 style="margin-top:0;color:#0F172A;">Blog / Notícias</h1>
+       <p class="muted">Conteúdos sobre sustentabilidade, dicas de instalação e tendências do setor.</p>
+       <div class="spacer-sm"></div>
+       <div class="grid grid-3">
+         <article class="card reveal">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1542317853-ebf6c8d8a9b4?q=80&w=1200&auto=format&fit=crop" alt="Sustentabilidade"></div>
+           <div class="card__body">
+             <h3 class="card__title">Sustentabilidade na construção</h3>
+             <p class="card__text">Como sistemas eficientes de condução contribuem para economizar recursos.</p>
+             <a class="btn secondary" href="#">Ler mais</a>
+           </div>
+         </article>
+         <article class="card reveal">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?q=80&w=1200&auto=format&fit=crop" alt="Instalação"></div>
+           <div class="card__body">
+             <h3 class="card__title">5 dicas para uma instalação perfeita</h3>
+             <p class="card__text">Boas práticas para evitar vazamentos e retrabalho.</p>
+             <a class="btn secondary" href="#">Ler mais</a>
+           </div>
+         </article>
+         <article class="card reveal">
+           <div class="card__media"><img src="https://images.unsplash.com/photo-1552327359-672341bcfba7?q=80&w=1200&auto=format&fit=crop" alt="Tendências"></div>
+           <div class="card__body">
+             <h3 class="card__title">Tendências em infraestrutura predial</h3>
+             <p class="card__text">Inovações e materiais que estão transformando o mercado.</p>
+             <a class="btn secondary" href="#">Ler mais</a>
+           </div>
+         </article>
+       </div>
+     </div>
+   </section>
+
+   <footer class="footer">
+     <div class="container footer__grid">
+       <div>
+         <div class="brand" style="text-decoration:none;">
+           <span class="brand__logo">SP</span>
+           <span class="brand__name" style="color:#fff;">Sol PVC</span>
+         </div>
+         <p class="muted" style="margin-top:10px;color:#B9C6D4;">Tubos e conexões para obras que constroem o futuro.</p>
+       </div>
+       <div>
+         <h4 style="margin:0 0 10px;color:#fff;">Páginas</h4>
+         <a href="index.html">Home</a><br>
+         <a href="produtos.html">Produtos</a>
+       </div>
+       <div>
+         <h4 style="margin:0 0 10px;color:#fff;">Suporte</h4>
+         <a href="downloads.html">Downloads</a><br>
+         <a href="contato.html">Contato</a>
+       </div>
+       <div>
+         <h4 style="margin:0 0 10px;color:#fff;">Redes</h4>
+         <a href="#">Instagram</a><br>
+         <a href="#">LinkedIn</a>
+       </div>
+     </div>
+     <div class="container footer__bottom">
+       <span>© <span id="year"></span> Sol PVC. Todos os direitos reservados.</span>
+       <span>Privacidade • Termos</span>
+     </div>
+   </footer>
+
+   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+   <script src="assets/js/main.js"></script>
+ </body>
+ </html>
+
